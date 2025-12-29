@@ -1,0 +1,26 @@
+'use client'
+
+import { motion } from 'framer-motion'
+
+export function ServicesHero() {
+  return (
+    <section className="pt-32 pb-16 bg-gradient-to-b from-dark-bg to-dark-surface">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-center"
+        >
+          <h1 className="font-display font-bold text-4xl md:text-6xl mb-6">
+            Our <span className="gradient-text">Services</span>
+          </h1>
+          <p className="text-xl md:text-2xl text-dark-muted max-w-4xl mx-auto leading-relaxed">
+            Comprehensive technology solutions designed to accelerate your business growth 
+            and digital transformation journey.
+          </p>
+        </motion.div>
+      </div>
+    </section>
+  )
+}
